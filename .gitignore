@@ -1,0 +1,13 @@
+# Compiled class files
+*.class
+
+# VS Code settings
+.vscode/
+
+# IntelliJ
+.idea/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
